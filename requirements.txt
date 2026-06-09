@@ -1,0 +1,12 @@
+# UnrealHelper — dependencies Python
+# installation: pip install -r requirements.txt
+
+# MCP Framework (FastMCP — modern implementation Model Context Protocol)
+fastmcp>=2.0.0
+
+# GUI Framework (CustomTkinter — modern widgets on top tkinter)
+customtkinter>=5.2.0
+
+# Optional dependencies for extended functionality
+# pillow>=10.0.0        # To display images in GUI (icons, preview)
+# httpx>=0.27.0         # For direct integration with Claude API (if not via Desktop)
